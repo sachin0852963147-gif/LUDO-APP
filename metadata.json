@@ -1,0 +1,6 @@
+{
+  "name": "Ludo Royale",
+  "description": "Ludo gaming platform with separated User Panel and Admin Panel, wallet system, dynamic UPI QR deposits, withdrawals, and role-based sub-admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
